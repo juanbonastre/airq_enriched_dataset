@@ -1,0 +1,231 @@
+date,year,name,scope,ccaa_code,ccaa_name,codauto,is_national
+2022-01-01,2022,New Year's Day,nacional,,,,True
+2022-01-06,2022,Epiphany,nacional,,,,True
+2022-02-28,2022,Andalusia Day,ccaa,AN,Andalucía,01,False
+2022-03-01,2022,Day of the Balearic Islands,ccaa,IB,Illes Balears,04,False
+2022-03-19,2022,Saint Joseph's Day,ccaa,VC,Comunitat Valenciana,10,False
+2022-04-14,2022,Maundy Thursday,ccaa,AN,Andalucía,01,False
+2022-04-14,2022,Maundy Thursday,ccaa,AR,Aragón,02,False
+2022-04-14,2022,Maundy Thursday,ccaa,AS,Principado de Asturias,03,False
+2022-04-14,2022,Maundy Thursday,ccaa,CB,Cantabria,06,False
+2022-04-14,2022,Maundy Thursday,ccaa,CE,Ceuta,18,False
+2022-04-14,2022,Maundy Thursday,ccaa,CL,Castilla y León,07,False
+2022-04-14,2022,Maundy Thursday,ccaa,CM,Castilla-La Mancha,08,False
+2022-04-14,2022,Maundy Thursday,ccaa,CN,Canarias,05,False
+2022-04-14,2022,Maundy Thursday,ccaa,EX,Extremadura,11,False
+2022-04-14,2022,Maundy Thursday,ccaa,GA,Galicia,12,False
+2022-04-14,2022,Maundy Thursday,ccaa,IB,Illes Balears,04,False
+2022-04-14,2022,Maundy Thursday,ccaa,MC,Región de Murcia,14,False
+2022-04-14,2022,Maundy Thursday,ccaa,MD,Comunidad de Madrid,13,False
+2022-04-14,2022,Maundy Thursday,ccaa,ML,Melilla,19,False
+2022-04-14,2022,Maundy Thursday,ccaa,NC,Comunidad Foral de Navarra,15,False
+2022-04-14,2022,Maundy Thursday,ccaa,PV,País Vasco,16,False
+2022-04-14,2022,Maundy Thursday,ccaa,RI,La Rioja,17,False
+2022-04-14,2022,Maundy Thursday,ccaa,VC,Comunitat Valenciana,10,False
+2022-04-15,2022,Good Friday,nacional,,,,True
+2022-04-18,2022,Easter Monday,ccaa,CT,Cataluña,09,False
+2022-04-18,2022,Easter Monday,ccaa,IB,Illes Balears,04,False
+2022-04-18,2022,Easter Monday,ccaa,NC,Comunidad Foral de Navarra,15,False
+2022-04-18,2022,Easter Monday,ccaa,PV,País Vasco,16,False
+2022-04-18,2022,Easter Monday,ccaa,RI,La Rioja,17,False
+2022-04-18,2022,Easter Monday,ccaa,VC,Comunitat Valenciana,10,False
+2022-04-23,2022,Saint George's Day,ccaa,AR,Aragón,02,False
+2022-04-23,2022,Castile and León Day,ccaa,CL,Castilla y León,07,False
+2022-05-02,2022,Monday following Labor Day,ccaa,AN,Andalucía,01,False
+2022-05-02,2022,Monday following Labor Day,ccaa,AR,Aragón,02,False
+2022-05-02,2022,Monday following Labor Day,ccaa,AS,Principado de Asturias,03,False
+2022-05-02,2022,Monday following Labor Day,ccaa,CL,Castilla y León,07,False
+2022-05-02,2022,Monday following Labor Day,ccaa,EX,Extremadura,11,False
+2022-05-02,2022,Monday following Labor Day,ccaa,MC,Región de Murcia,14,False
+2022-05-02,2022,Madrid Day,ccaa,MD,Comunidad de Madrid,13,False
+2022-05-03,2022,Eid al-Fitr,ccaa,ML,Melilla,19,False
+2022-05-17,2022,Galician Literature Day,ccaa,GA,Galicia,12,False
+2022-05-30,2022,Day of the Canary Islands,ccaa,CN,Canarias,05,False
+2022-05-31,2022,Castilla-La Mancha Day,ccaa,CM,Castilla-La Mancha,08,False
+2022-06-06,2022,Whit Monday,ccaa,CT,Cataluña,09,False
+2022-06-09,2022,Murcia Day,ccaa,MC,Región de Murcia,14,False
+2022-06-09,2022,La Rioja Day,ccaa,RI,La Rioja,17,False
+2022-06-13,2022,Saint Anthony's Day,ccaa,CE,Ceuta,18,False
+2022-06-16,2022,Corpus Christi,ccaa,CM,Castilla-La Mancha,08,False
+2022-06-24,2022,Saint John the Baptist,ccaa,CT,Cataluña,09,False
+2022-06-24,2022,Saint John the Baptist,ccaa,GA,Galicia,12,False
+2022-06-24,2022,Saint John the Baptist,ccaa,VC,Comunitat Valenciana,10,False
+2022-07-09,2022,Eid al-Adha,ccaa,CE,Ceuta,18,False
+2022-07-11,2022,Eid al-Adha,ccaa,ML,Melilla,19,False
+2022-07-25,2022,Galician National Day,ccaa,GA,Galicia,12,False
+2022-07-25,2022,Saint James' Day,ccaa,MD,Comunidad de Madrid,13,False
+2022-07-25,2022,Saint James' Day,ccaa,NC,Comunidad Foral de Navarra,15,False
+2022-07-25,2022,Saint James' Day,ccaa,PV,País Vasco,16,False
+2022-07-28,2022,Cantabria Institutions Day,ccaa,CB,Cantabria,06,False
+2022-08-05,2022,Santa Maria of Africa,ccaa,CE,Ceuta,18,False
+2022-08-15,2022,Assumption Day,nacional,,,,True
+2022-09-02,2022,Ceuta Day,ccaa,CE,Ceuta,18,False
+2022-09-06,2022,V Centennial of the Circumnavigation of the World,ccaa,PV,País Vasco,16,False
+2022-09-08,2022,Asturias Day,ccaa,AS,Principado de Asturias,03,False
+2022-09-08,2022,Extremadura Day,ccaa,EX,Extremadura,11,False
+2022-09-08,2022,Day of Our Lady of Victory,ccaa,ML,Melilla,19,False
+2022-09-15,2022,Our Lady of Bien Aparecida,ccaa,CB,Cantabria,06,False
+2022-09-17,2022,Melilla Day,ccaa,ML,Melilla,19,False
+2022-10-12,2022,National Day,nacional,,,,True
+2022-11-01,2022,All Saints' Day,nacional,,,,True
+2022-12-03,2022,Saint Francis Xavier's Day,ccaa,NC,Comunidad Foral de Navarra,15,False
+2022-12-06,2022,Constitution Day,nacional,,,,True
+2022-12-08,2022,Immaculate Conception,nacional,,,,True
+2022-12-26,2022,Monday following Christmas Day,ccaa,AN,Andalucía,01,False
+2022-12-26,2022,Monday following Christmas Day,ccaa,AR,Aragón,02,False
+2022-12-26,2022,Monday following Christmas Day,ccaa,AS,Principado de Asturias,03,False
+2022-12-26,2022,Monday following Christmas Day,ccaa,CB,Cantabria,06,False
+2022-12-26,2022,Monday following Christmas Day,ccaa,CL,Castilla y León,07,False
+2022-12-26,2022,Monday following Christmas Day,ccaa,CM,Castilla-La Mancha,08,False
+2022-12-26,2022,Monday following Christmas Day,ccaa,CN,Canarias,05,False
+2022-12-26,2022,Saint Stephen's Day,ccaa,CT,Cataluña,09,False
+2022-12-26,2022,Monday following Christmas Day,ccaa,EX,Extremadura,11,False
+2022-12-26,2022,Monday following Christmas Day,ccaa,IB,Illes Balears,04,False
+2022-12-26,2022,Monday following Christmas Day,ccaa,MC,Región de Murcia,14,False
+2022-12-26,2022,Monday following Christmas Day,ccaa,MD,Comunidad de Madrid,13,False
+2022-12-26,2022,Monday following Christmas Day,ccaa,ML,Melilla,19,False
+2022-12-26,2022,Monday following Christmas Day,ccaa,NC,Comunidad Foral de Navarra,15,False
+2022-12-26,2022,Monday following Christmas Day,ccaa,RI,La Rioja,17,False
+2023-01-02,2023,Monday following New Year's Day,ccaa,AN,Andalucía,01,False
+2023-01-02,2023,Monday following New Year's Day,ccaa,AR,Aragón,02,False
+2023-01-02,2023,Monday following New Year's Day,ccaa,AS,Principado de Asturias,03,False
+2023-01-02,2023,Monday following New Year's Day,ccaa,CL,Castilla y León,07,False
+2023-01-02,2023,Monday following New Year's Day,ccaa,MC,Región de Murcia,14,False
+2023-01-06,2023,Epiphany,nacional,,,,True
+2023-02-21,2023,Shrove Tuesday,ccaa,EX,Extremadura,11,False
+2023-02-28,2023,Andalusia Day,ccaa,AN,Andalucía,01,False
+2023-03-01,2023,Day of the Balearic Islands,ccaa,IB,Illes Balears,04,False
+2023-03-13,2023,Statute of Autonomy of Melilla Day,ccaa,ML,Melilla,19,False
+2023-03-20,2023,Monday following Saint Joseph's Day,ccaa,MD,Comunidad de Madrid,13,False
+2023-04-06,2023,Maundy Thursday,ccaa,AN,Andalucía,01,False
+2023-04-06,2023,Maundy Thursday,ccaa,AR,Aragón,02,False
+2023-04-06,2023,Maundy Thursday,ccaa,AS,Principado de Asturias,03,False
+2023-04-06,2023,Maundy Thursday,ccaa,CB,Cantabria,06,False
+2023-04-06,2023,Maundy Thursday,ccaa,CE,Ceuta,18,False
+2023-04-06,2023,Maundy Thursday,ccaa,CL,Castilla y León,07,False
+2023-04-06,2023,Maundy Thursday,ccaa,CM,Castilla-La Mancha,08,False
+2023-04-06,2023,Maundy Thursday,ccaa,CN,Canarias,05,False
+2023-04-06,2023,Maundy Thursday,ccaa,EX,Extremadura,11,False
+2023-04-06,2023,Maundy Thursday,ccaa,GA,Galicia,12,False
+2023-04-06,2023,Maundy Thursday,ccaa,IB,Illes Balears,04,False
+2023-04-06,2023,Maundy Thursday,ccaa,MC,Región de Murcia,14,False
+2023-04-06,2023,Maundy Thursday,ccaa,MD,Comunidad de Madrid,13,False
+2023-04-06,2023,Maundy Thursday,ccaa,ML,Melilla,19,False
+2023-04-06,2023,Maundy Thursday,ccaa,NC,Comunidad Foral de Navarra,15,False
+2023-04-06,2023,Maundy Thursday,ccaa,PV,País Vasco,16,False
+2023-04-06,2023,Maundy Thursday,ccaa,RI,La Rioja,17,False
+2023-04-07,2023,Good Friday,nacional,,,,True
+2023-04-10,2023,Easter Monday,ccaa,CT,Cataluña,09,False
+2023-04-10,2023,Easter Monday,ccaa,IB,Illes Balears,04,False
+2023-04-10,2023,Easter Monday,ccaa,NC,Comunidad Foral de Navarra,15,False
+2023-04-10,2023,Easter Monday,ccaa,PV,País Vasco,16,False
+2023-04-10,2023,Easter Monday,ccaa,RI,La Rioja,17,False
+2023-04-10,2023,Easter Monday,ccaa,VC,Comunitat Valenciana,10,False
+2023-04-21,2023,Eid al-Fitr,ccaa,ML,Melilla,19,False
+2023-04-24,2023,Monday following Saint George's Day,ccaa,AR,Aragón,02,False
+2023-05-01,2023,Labor Day,nacional,,,,True
+2023-05-02,2023,Madrid Day,ccaa,MD,Comunidad de Madrid,13,False
+2023-05-17,2023,Galician Literature Day,ccaa,GA,Galicia,12,False
+2023-05-30,2023,Day of the Canary Islands,ccaa,CN,Canarias,05,False
+2023-05-31,2023,Castilla-La Mancha Day,ccaa,CM,Castilla-La Mancha,08,False
+2023-06-08,2023,Corpus Christi,ccaa,CM,Castilla-La Mancha,08,False
+2023-06-09,2023,Murcia Day,ccaa,MC,Región de Murcia,14,False
+2023-06-09,2023,La Rioja Day,ccaa,RI,La Rioja,17,False
+2023-06-13,2023,Saint Anthony's Day,ccaa,CE,Ceuta,18,False
+2023-06-24,2023,Saint John the Baptist,ccaa,CT,Cataluña,09,False
+2023-06-24,2023,Saint John the Baptist,ccaa,VC,Comunitat Valenciana,10,False
+2023-06-29,2023,Eid al-Adha,ccaa,CE,Ceuta,18,False
+2023-06-29,2023,Eid al-Adha,ccaa,ML,Melilla,19,False
+2023-07-25,2023,Saint James' Day,ccaa,CL,Castilla y León,07,False
+2023-07-25,2023,Galician National Day,ccaa,GA,Galicia,12,False
+2023-07-25,2023,Saint James' Day,ccaa,NC,Comunidad Foral de Navarra,15,False
+2023-07-25,2023,Saint James' Day,ccaa,PV,País Vasco,16,False
+2023-07-28,2023,Cantabria Institutions Day,ccaa,CB,Cantabria,06,False
+2023-08-05,2023,Santa Maria of Africa,ccaa,CE,Ceuta,18,False
+2023-08-15,2023,Assumption Day,nacional,,,,True
+2023-09-02,2023,Ceuta Day,ccaa,CE,Ceuta,18,False
+2023-09-08,2023,Asturias Day,ccaa,AS,Principado de Asturias,03,False
+2023-09-08,2023,Extremadura Day,ccaa,EX,Extremadura,11,False
+2023-09-08,2023,Day of Our Lady of Victory,ccaa,ML,Melilla,19,False
+2023-09-11,2023,National Day of Catalonia,ccaa,CT,Cataluña,09,False
+2023-09-15,2023,Our Lady of Bien Aparecida,ccaa,CB,Cantabria,06,False
+2023-10-09,2023,Valencian Community Day,ccaa,VC,Comunitat Valenciana,10,False
+2023-10-12,2023,National Day,nacional,,,,True
+2023-11-01,2023,All Saints' Day,nacional,,,,True
+2023-12-04,2023,Monday following Saint Francis Xavier's Day,ccaa,NC,Comunidad Foral de Navarra,15,False
+2023-12-06,2023,Constitution Day,nacional,,,,True
+2023-12-08,2023,Immaculate Conception,nacional,,,,True
+2023-12-25,2023,Christmas Day,nacional,,,,True
+2023-12-26,2023,Saint Stephen's Day,ccaa,CT,Cataluña,09,False
+2024-01-01,2024,New Year's Day,nacional,,,,True
+2024-01-06,2024,Epiphany,nacional,,,,True
+2024-02-13,2024,Shrove Tuesday,ccaa,EX,Extremadura,11,False
+2024-02-28,2024,Andalusia Day,ccaa,AN,Andalucía,01,False
+2024-03-01,2024,Day of the Balearic Islands,ccaa,IB,Illes Balears,04,False
+2024-03-19,2024,Saint Joseph's Day,ccaa,MC,Región de Murcia,14,False
+2024-03-19,2024,Saint Joseph's Day,ccaa,VC,Comunitat Valenciana,10,False
+2024-03-28,2024,Maundy Thursday,ccaa,AN,Andalucía,01,False
+2024-03-28,2024,Maundy Thursday,ccaa,AR,Aragón,02,False
+2024-03-28,2024,Maundy Thursday,ccaa,AS,Principado de Asturias,03,False
+2024-03-28,2024,Maundy Thursday,ccaa,CB,Cantabria,06,False
+2024-03-28,2024,Maundy Thursday,ccaa,CE,Ceuta,18,False
+2024-03-28,2024,Maundy Thursday,ccaa,CL,Castilla y León,07,False
+2024-03-28,2024,Maundy Thursday,ccaa,CM,Castilla-La Mancha,08,False
+2024-03-28,2024,Maundy Thursday,ccaa,CN,Canarias,05,False
+2024-03-28,2024,Maundy Thursday,ccaa,EX,Extremadura,11,False
+2024-03-28,2024,Maundy Thursday,ccaa,GA,Galicia,12,False
+2024-03-28,2024,Maundy Thursday,ccaa,IB,Illes Balears,04,False
+2024-03-28,2024,Maundy Thursday,ccaa,MC,Región de Murcia,14,False
+2024-03-28,2024,Maundy Thursday,ccaa,MD,Comunidad de Madrid,13,False
+2024-03-28,2024,Maundy Thursday,ccaa,ML,Melilla,19,False
+2024-03-28,2024,Maundy Thursday,ccaa,NC,Comunidad Foral de Navarra,15,False
+2024-03-28,2024,Maundy Thursday,ccaa,PV,País Vasco,16,False
+2024-03-28,2024,Maundy Thursday,ccaa,RI,La Rioja,17,False
+2024-03-29,2024,Good Friday,nacional,,,,True
+2024-04-01,2024,Easter Monday,ccaa,CB,Cantabria,06,False
+2024-04-01,2024,Easter Monday,ccaa,CT,Cataluña,09,False
+2024-04-01,2024,Easter Monday,ccaa,IB,Illes Balears,04,False
+2024-04-01,2024,Easter Monday,ccaa,NC,Comunidad Foral de Navarra,15,False
+2024-04-01,2024,Easter Monday,ccaa,PV,País Vasco,16,False
+2024-04-01,2024,Easter Monday,ccaa,RI,La Rioja,17,False
+2024-04-01,2024,Easter Monday,ccaa,VC,Comunitat Valenciana,10,False
+2024-04-10,2024,Eid al-Fitr,ccaa,ML,Melilla,19,False
+2024-04-23,2024,Saint George's Day,ccaa,AR,Aragón,02,False
+2024-04-23,2024,Castile and León Day,ccaa,CL,Castilla y León,07,False
+2024-05-01,2024,Labor Day,nacional,,,,True
+2024-05-02,2024,Madrid Day,ccaa,MD,Comunidad de Madrid,13,False
+2024-05-17,2024,Galician Literature Day,ccaa,GA,Galicia,12,False
+2024-05-30,2024,Corpus Christi,ccaa,CM,Castilla-La Mancha,08,False
+2024-05-30,2024,Day of the Canary Islands,ccaa,CN,Canarias,05,False
+2024-05-31,2024,Castilla-La Mancha Day,ccaa,CM,Castilla-La Mancha,08,False
+2024-06-10,2024,Monday following La Rioja Day,ccaa,RI,La Rioja,17,False
+2024-06-13,2024,Saint Anthony's Day,ccaa,CE,Ceuta,18,False
+2024-06-17,2024,Eid al-Adha,ccaa,CE,Ceuta,18,False
+2024-06-17,2024,Eid al-Adha,ccaa,ML,Melilla,19,False
+2024-06-24,2024,Saint John the Baptist,ccaa,CT,Cataluña,09,False
+2024-06-24,2024,Saint John the Baptist,ccaa,VC,Comunitat Valenciana,10,False
+2024-07-25,2024,Saint James' Day,ccaa,CB,Cantabria,06,False
+2024-07-25,2024,Galician National Day,ccaa,GA,Galicia,12,False
+2024-07-25,2024,Saint James' Day,ccaa,MD,Comunidad de Madrid,13,False
+2024-07-25,2024,Saint James' Day,ccaa,NC,Comunidad Foral de Navarra,15,False
+2024-07-25,2024,Saint James' Day,ccaa,PV,País Vasco,16,False
+2024-08-05,2024,Santa Maria of Africa,ccaa,CE,Ceuta,18,False
+2024-08-15,2024,Assumption Day,nacional,,,,True
+2024-09-02,2024,Ceuta Day,ccaa,CE,Ceuta,18,False
+2024-09-09,2024,Monday following Asturias Day,ccaa,AS,Principado de Asturias,03,False
+2024-09-11,2024,National Day of Catalonia,ccaa,CT,Cataluña,09,False
+2024-09-17,2024,Melilla Day,ccaa,ML,Melilla,19,False
+2024-10-09,2024,Valencian Community Day,ccaa,VC,Comunitat Valenciana,10,False
+2024-10-12,2024,National Day,nacional,,,,True
+2024-11-01,2024,All Saints' Day,nacional,,,,True
+2024-12-03,2024,Saint Francis Xavier's Day,ccaa,NC,Comunidad Foral de Navarra,15,False
+2024-12-06,2024,Constitution Day,nacional,,,,True
+2024-12-09,2024,Monday following Immaculate Conception,ccaa,AN,Andalucía,01,False
+2024-12-09,2024,Monday following Immaculate Conception,ccaa,AR,Aragón,02,False
+2024-12-09,2024,Monday following Immaculate Conception,ccaa,AS,Principado de Asturias,03,False
+2024-12-09,2024,Monday following Immaculate Conception,ccaa,CL,Castilla y León,07,False
+2024-12-09,2024,Monday following Immaculate Conception,ccaa,EX,Extremadura,11,False
+2024-12-09,2024,Monday following Immaculate Conception,ccaa,MC,Región de Murcia,14,False
+2024-12-09,2024,Monday following Immaculate Conception,ccaa,ML,Melilla,19,False
+2024-12-25,2024,Christmas Day,nacional,,,,True
+2024-12-26,2024,Saint Stephen's Day,ccaa,CT,Cataluña,09,False

@@ -1,0 +1,59 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+.env
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Secrets / credentials ─────────────────────────────────────────────────────
+.env
+*.env
+secrets.py
+api_keys.py
+
+# ── Raw downloaded data (large binary/CSV archives) ───────────────────────────
+airq/downloaded_data/
+aemet/downloaded_data/
+mitma_movility/downloaded_data/
+
+# ── Processed per-station CSVs (large, reproducible from source data) ─────────
+airq/data/stations/
+airq/data_daily/stations/
+aemet/data/stations/
+mitma_movility/data/
+
+# ── Final merged parquets (large, reproducible from source data) ───────────────
+stations_merged/
+stations_merged_daily/
+
+# ── Figures and generated stats ───────────────────────────────────────────────
+figures/
+figures_merged/
+*.png
+*.pdf
+dataset_statistics.csv
+merged_dataset_stats_hourly.csv
+merged_dataset_stats_daily.csv
+
+# ── OS / editor ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.code-workspace
